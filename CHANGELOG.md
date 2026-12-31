@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.23](https://github.com/nativescript-community/ble/compare/v3.1.22...v3.1.23) (2026-12-31)
+
+### Bug Fixes
+
+* **android:** Device disconnect type error ([0c7e1ec](https://github.com/nativescript-community/ble/commit/0c7e1ecbda1dbbeb4ebad32f52dca061ab83296d))
+* **android:** do not throw when a disconnect arrives for an address without a connection entry ([239c79a](https://github.com/nativescript-community/ble/commit/239c79a29150749f6a36a5cba7a37598ed6e0921))
+
 ## [3.1.22](https://github.com/nativescript-community/ble/compare/v3.1.21...v3.1.22) (2025-02-07)
 
 ### Bug Fixes
