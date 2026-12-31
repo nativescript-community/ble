@@ -2632,8 +2632,11 @@ export class Bluetooth extends BluetoothCommon {
                 name: device.getName()
             });
 
+            // there might be no entry: it was removed by clearAdvertismentCache() or the device never went through this plugin
             const stateObject = this.connections[address];
-            stateObject.state = 'disconnected';
+            if (stateObject) {
+                stateObject.state = 'disconnected';
+            }
             if (stateObject && stateObject.onDisconnected) {
                 stateObject.onDisconnected({
                     UUID: address,
